@@ -126,6 +126,10 @@ export async function POST(req: Request) {
 }
 ```
 
+## Related posts on my blog
+- [5 payment bugs I found in webhooks and subscriptions](https://matias-pozzi.dev/en/blog/payment-integration-bugs)
+- [How recurring payments work (and why your bank doesn't run them for you)](https://matias-pozzi.dev/en/blog/how-recurring-payments-work)
+
 ## Learn more
 - [Next.js: installation](https://nextjs.org/docs/app/getting-started/installation)
 - [Supabase: row-level security](https://supabase.com/docs/guides/database/postgres/row-level-security)
